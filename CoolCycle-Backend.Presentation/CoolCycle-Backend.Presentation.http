@@ -1,0 +1,6 @@
+@CoolCycle_Backend.Presentation_HostAddress = http://localhost:5192
+
+GET {{CoolCycle_Backend.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

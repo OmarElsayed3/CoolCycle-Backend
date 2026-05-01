@@ -1,0 +1,10 @@
+[
+  {
+    "Name": "Admin User",
+    "City": "Fayoum",
+    "Email": "admin@coolCycle.com",
+    "PhoneNumber": "+1234567890",
+    "Password": "Admin.123!",
+    "Role": "Admin"
+  }
+]

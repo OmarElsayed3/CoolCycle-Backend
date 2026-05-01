@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "018f8c4e-2d6a-7f3c-b7d5-9e3b5d8c1a42",
+    "Name": "Admin",
+    "NormalizedName": "ADMIN",
+    "Description": "Administrator role with full system access",
+    "ConcurrencyStamp": "3a7607d0-34ce-48f7-ae5e-efe0517d2339"
+  },
+  {
+    "Id": "018f8c4e-2d6a-7f3c-b7d5-9e3b5d8c1a43",
+    "Name": "User",
+    "NormalizedName": "USER",
+    "Description": "Standard user role with limited access",
+    "ConcurrencyStamp": "b1c2d3e4-f5g6-7h8i-9j0k-l1m2n3o4p5q6"
+  }
+]
